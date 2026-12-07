@@ -1,0 +1,39 @@
+name: Update README Blog Posts
+
+# Schedule intentionally disabled pending confirmation of Actions eligibility.
+# Intended weekly schedule: Friday 17:17 UTC (20:17 Türkiye).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-blog-update
+  cancel-in-progress: false
+
+jobs:
+  update-blog:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+      - name: Test RSS updater
+        run: python3 -m unittest discover -s tests
+      - name: Update blog posts
+        run: python3 scripts/update-blog-posts.py
+      - name: Commit and push changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: update latest blog posts"
+          git push origin HEAD:main
