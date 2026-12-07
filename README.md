@@ -1,38 +1,65 @@
-## Hey, I'm Halil 👋
+# Halil Yesilyurt
 
-💻 I’m a full-stack software developer who enjoys solving product challenges with practical, scalable solutions. I work across frontend and backend, building modern web applications with a strong focus on performance, accessibility, and maintainable architecture.
+**Software Engineer | Full-Stack Development, Architecture & Performance**
 
-🤝 I enjoy collaborating with teams, value continuous learning, and like sharing knowledge with others. I’m also open to contributing to open-source projects.
+I'm a software engineer with over four years of professional experience building performant, accessible, and maintainable web applications.
 
-<img src="https://komarev.com/ghpvc/?username=halil-yesilyurt&label=visitors&color=0e75b6&style=flat" alt="halil-yesilyurt" />
+My professional background includes developing and maintaining 350+ production websites serving K–12 schools and districts across the United States, alongside independent software development and full-stack application projects.
 
-<br />
+My work focuses on application architecture, frontend and backend development, performance optimization, accessibility, application security, and reliable software delivery.
 
-## 🧰 Languages and Tools:
+Open to remote software engineering opportunities with international teams.
 
-[![React](https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB)](#)
-[![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white)](#)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](#)
-[![TailwindCSS](https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC.svg?logo=tailwind-css&logoColor=white)](#)
-[![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white)](#)
-[![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#)
-[![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)](#)
-[![Sass](https://img.shields.io/badge/Sass-C69?logo=sass&logoColor=fff)](#)
-[![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=fff)](#)
-[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)
-[![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white)](#)
-[![WordPress](https://img.shields.io/badge/WordPress-%2321759B.svg?logo=wordpress&logoColor=white)](#)
-[![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)](#)
+[Portfolio](https://halilyesilyurt.com) · [LinkedIn](https://www.linkedin.com/in/halilyesilyurt/) · [Technical Blog](https://halilyesilyurt.com/blog)
 
-<br />
+## Technical Expertise
 
-## 📝 Latest Blog Posts
+| Area | Technologies & Practices |
+| --- | --- |
+| Languages | TypeScript, JavaScript, SQL, PHP |
+| Frontend | React, Next.js, HTML, CSS, Tailwind CSS, Redux |
+| Backend & Database | Node.js, PostgreSQL, Supabase, REST APIs |
+| Testing | Playwright, Jest, React Testing Library |
+| Infrastructure & Delivery | Git, GitHub Actions, Docker, CI/CD |
+| CMS | WordPress, Advanced Custom Fields |
+| Web Engineering | Software Architecture, Web Performance, Accessibility, Application Security, Technical SEO |
+
+## Selected Projects
+
+### [Zentro](https://zentro.halilyesilyurt.com)
+
+An AI-powered collaborative workspace featuring real-time editing, semantic search, rich-text editing, and interactive knowledge visualization.
+
+**Stack:** Next.js, TypeScript, Supabase, PostgreSQL, Yjs, Tiptap, OpenAI API
+
+### [Code & Tech](https://code-and-tech.halilyesilyurt.com)
+
+A technology publishing platform rebuilt from legacy WordPress content, featuring structured article rendering, search, content migration, and technical SEO.
+
+**Stack:** Next.js, React, TypeScript, Tailwind CSS
+
+### [HomeCrew Solutions](https://homecrew-solutions.halilyesilyurt.com)
+
+A custom WordPress theme demonstrating modular PHP templates, structured content management, responsive interfaces, and custom form processing.
+
+**Stack:** WordPress, PHP, ACF, JavaScript, HTML, CSS
+
+### [Developer Portfolio & Technical Blog](https://halilyesilyurt.com)
+
+A personal software engineering portfolio and technical publishing platform featuring project case studies, MDX-based articles, and a focus on performance, accessibility, and maintainability.
+
+**Stack:** Next.js, TypeScript, Tailwind CSS, MDX
+
+## Latest Blog Posts
+
+I write about software architecture, application security, web performance, accessibility, automated testing, and practical software engineering.
+
 <!--BLOG-START-->
-- [Master Chrome DevTools: A Deep Dive into Network and Performance Tabs](https://halilyesilyurt.com/blog/master-chrome-devtools-network-performance-tabs)
-- [Mastering CSS Grid: Build Masonry and Bento Layouts Without Libraries](https://halilyesilyurt.com/blog/mastering-css-grid-real-world-layouts)
-- [Gutenberg Block Development: Create Custom Blocks Without Plugins](https://halilyesilyurt.com/blog/gutenberg-block-development-guide-from-scratch)
-- [Mastering Next.js Middleware: Authentication and Redirects at the Edge](https://halilyesilyurt.com/blog/nextjs-middleware-authentication-redirects-guide)
-- [The "Full Stack" Frontend Dev: How Much Backend Knowledge Do You Need in 2026?](https://halilyesilyurt.com/blog/full-stack-frontend-backend-knowledge-2026)
+- [Debugging Slow Interactions: A Practical Guide to Interaction to Next Paint (INP)](https://halilyesilyurt.com/blog/debugging-slow-interactions-inp)
+- [Securing Multi-Tenant SaaS Applications: Tenant Isolation Beyond Authentication](https://halilyesilyurt.com/blog/securing-multi-tenant-saas-applications)
+- [Beyond Folder Structure: Designing Maintainable Frontend Architecture](https://halilyesilyurt.com/blog/maintainable-frontend-architecture)
+- [Testing Responsive Layouts Beyond Screenshots](https://halilyesilyurt.com/blog/testing-responsive-layouts-beyond-screenshots)
+- [Debugging WooCommerce Checkout Failures Without Breaking Payment State](https://halilyesilyurt.com/blog/debugging-woocommerce-checkout-failures-without-breaking-payment-state)
 <!--BLOG-END-->
+
+[Browse all articles →](https://halilyesilyurt.com/blog)
