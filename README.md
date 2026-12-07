@@ -12,6 +12,8 @@ Open to remote software engineering opportunities with international teams.
 
 [Portfolio](https://halilyesilyurt.com) · [LinkedIn](https://www.linkedin.com/in/halilyesilyurt/) · [Technical Blog](https://halilyesilyurt.com/blog)
 
+<img src="https://komarev.com/ghpvc/?username=halil-yesilyurt&label=visitors&color=0e75b6&style=flat" alt="Profile visitors" />
+
 ## Technical Expertise
 
 | Area | Technologies & Practices |
