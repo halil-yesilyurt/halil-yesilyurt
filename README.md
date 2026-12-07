@@ -1,20 +1,17 @@
-# Halil Yesilyurt
+## Software Engineer
 
-**Software Engineer | Full-Stack Development, Architecture & Performance**
+I build performant, accessible, and maintainable web applications. With over four years of professional experience, my work spans full-stack development, application architecture, security, and software quality.
 
-I'm a software engineer with over four years of professional experience building performant, accessible, and maintainable web applications.
-
-My professional background includes developing and maintaining 350+ production websites serving K–12 schools and districts across the United States, alongside independent software development and full-stack application projects.
-
-My work focuses on application architecture, frontend and backend development, performance optimization, accessibility, application security, and reliable software delivery.
-
-Open to remote software engineering opportunities with international teams.
+I enjoy solving practical engineering problems and sharing what I learn through technical writing. Open to remote opportunities with international teams.
 
 [Portfolio](https://halilyesilyurt.com) · [LinkedIn](https://www.linkedin.com/in/halilyesilyurt/) · [Technical Blog](https://halilyesilyurt.com/blog)
 
 <img src="https://komarev.com/ghpvc/?username=halil-yesilyurt&label=visitors&color=0e75b6&style=flat" alt="Profile visitors" />
 
 ## Technical Expertise
+
+<details>
+<summary>Languages, technologies & engineering practices</summary>
 
 | Area | Technologies & Practices |
 | --- | --- |
@@ -24,37 +21,54 @@ Open to remote software engineering opportunities with international teams.
 | Testing | Playwright, Jest, React Testing Library |
 | Infrastructure & Delivery | Git, GitHub Actions, Docker, CI/CD |
 | CMS | WordPress, Advanced Custom Fields |
-| Web Engineering | Software Architecture, Web Performance, Accessibility, Application Security, Technical SEO |
+| Web Engineering | Architecture, Performance, Accessibility, Security, Technical SEO |
+
+</details>
 
 ## Selected Projects
 
-### [Zentro](https://zentro.halilyesilyurt.com)
+<details>
+<summary><strong>Zentro</strong> — AI-powered collaborative workspace</summary>
 
-An AI-powered collaborative workspace featuring real-time editing, semantic search, rich-text editing, and interactive knowledge visualization.
+Real-time editing, semantic search, rich-text editing, and interactive knowledge visualization.
 
 **Stack:** Next.js, TypeScript, Supabase, PostgreSQL, Yjs, Tiptap, OpenAI API
 
-### [Code & Tech](https://code-and-tech.halilyesilyurt.com)
+[Live demo](https://zentro.halilyesilyurt.com)
 
-A technology publishing platform rebuilt from legacy WordPress content, featuring structured article rendering, search, content migration, and technical SEO.
+</details>
+<details>
+<summary><strong>Code &amp; Tech</strong> — Technology publishing platform</summary>
+
+A Next.js publishing platform rebuilt from legacy WordPress content, featuring search, structured article rendering, and technical SEO.
 
 **Stack:** Next.js, React, TypeScript, Tailwind CSS
 
-### [HomeCrew Solutions](https://homecrew-solutions.halilyesilyurt.com)
+[Live website](https://code-and-tech.halilyesilyurt.com)
 
-A custom WordPress theme demonstrating modular PHP templates, structured content management, responsive interfaces, and custom form processing.
+</details>
+<details>
+<summary><strong>HomeCrew Solutions</strong> — Custom WordPress theme</summary>
+
+Modular PHP templates, structured content management, responsive interfaces, and custom form processing.
 
 **Stack:** WordPress, PHP, ACF, JavaScript, HTML, CSS
 
-### [Developer Portfolio & Technical Blog](https://halilyesilyurt.com)
+[Live demo](https://homecrew-solutions.halilyesilyurt.com)
 
-A personal software engineering portfolio and technical publishing platform featuring project case studies, MDX-based articles, and a focus on performance, accessibility, and maintainability.
+</details>
+<details>
+<summary><strong>Developer Portfolio &amp; Technical Blog</strong></summary>
+
+A software engineering portfolio and MDX publishing platform focused on performance, accessibility, and maintainability.
 
 **Stack:** Next.js, TypeScript, Tailwind CSS, MDX
 
-## Latest Blog Posts
+[Live website](https://halilyesilyurt.com)
 
-I write about software architecture, application security, web performance, accessibility, automated testing, and practical software engineering.
+</details>
+
+## Latest Blog Posts
 
 <!--BLOG-START-->
 - [Debugging Slow Interactions: A Practical Guide to Interaction to Next Paint (INP)](https://halilyesilyurt.com/blog/debugging-slow-interactions-inp)
