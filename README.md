@@ -71,11 +71,11 @@ A software engineering portfolio and MDX publishing platform focused on performa
 ## Latest Blog Posts
 
 <!--BLOG-START-->
+- [Beyond Code Coverage: Building a Testing Strategy That Catches Real Bugs](https://halilyesilyurt.com/blog/beyond-code-coverage-testing-strategy)
 - [Debugging Slow Interactions: A Practical Guide to Interaction to Next Paint (INP)](https://halilyesilyurt.com/blog/debugging-slow-interactions-inp)
 - [Securing Multi-Tenant SaaS Applications: Tenant Isolation Beyond Authentication](https://halilyesilyurt.com/blog/securing-multi-tenant-saas-applications)
 - [Beyond Folder Structure: Designing Maintainable Frontend Architecture](https://halilyesilyurt.com/blog/maintainable-frontend-architecture)
 - [Testing Responsive Layouts Beyond Screenshots](https://halilyesilyurt.com/blog/testing-responsive-layouts-beyond-screenshots)
-- [Debugging WooCommerce Checkout Failures Without Breaking Payment State](https://halilyesilyurt.com/blog/debugging-woocommerce-checkout-failures-without-breaking-payment-state)
 <!--BLOG-END-->
 
 [Browse all articles →](https://halilyesilyurt.com/blog)
